@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TDC Connect - MVP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Tela de Login -->
+        <div id="login-screen" class="screen active">
+            <div class="container">
+                <h1>TDC Connect</h1>
+                <p>Conecte-se com desenvolvedores próximos</p>
+                
+                <form id="login-form">
+                    <input type="text" id="name" placeholder="Nome completo" required>
+                    <input type="text" id="company" placeholder="Empresa" required>
+                    <input type="text" id="role" placeholder="Cargo/Função" required>
+                    <input type="text" id="technologies" placeholder="Tecnologias (separadas por vírgula)" required>
+                    <button type="submit">Entrar</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Tela Principal -->
+        <div id="main-screen" class="screen">
+            <header>
+                <h2>Pessoas Próximas</h2>
+                <div class="user-info">
+                    <span id="user-name"></span>
+                    <button id="refresh-btn">🔄</button>
+                </div>
+            </header>
+
+            <div id="location-status" class="status-bar">
+                <span>📍 TDC Connect - MVP Demo</span>
+            </div>
+
+            <div id="nearby-users" class="users-list">
+                <!-- Lista de usuários próximos será inserida aqui -->
+            </div>
+        </div>
+
+        <!-- Tela de Chat -->
+        <div id="chat-screen" class="screen">
+            <header>
+                <button id="back-btn">← Voltar</button>
+                <h3 id="chat-user-name"></h3>
+            </header>
+
+            <div id="messages" class="messages-container">
+                <!-- Mensagens serão inseridas aqui -->
+            </div>
+
+            <div class="chat-input">
+                <input type="text" id="message-input" placeholder="Digite sua mensagem...">
+                <button id="send-btn">Enviar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
